@@ -1,0 +1,10 @@
+# Welcome to the repo-nice wiki!
+
+***
+
+Created by Gagandeep Singh.
+
+`select * from searches`
+
+
+***
